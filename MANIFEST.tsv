@@ -1,0 +1,32 @@
+path	description
+README.md	GitHub-ready project README with installation, feature extraction, screening, and upload instructions.
+requirements.txt	Python dependencies for screening and non-PyRosetta feature extraction.
+LICENSE	Private/proprietary default license notice.
+.gitignore	Git ignore rules for local outputs, caches, and large raw structure files.
+screen_with_pose_filter.py	Screening script for packaged ABpose graph pose filters.
+train_residue_graph_pose_filter.py	Runtime graph model, dataset builder, and prediction helpers.
+train_structure_pose_filter.py	Structure feature definitions used by graph global features.
+train_pose_reranker.py	Legacy Boltz/interface feature definitions used by the Boltz-enhanced model.
+train_pose_filter.py	Shared lightweight pose filter utilities required by feature definitions.
+selected_patch_features.py	Selected patch feature helper.
+sequence_pose_features.py	Optional sequence feature helper used by graph builder.
+feature_extraction/extract_pdb_features.py	Main entry point for extracting screening features from PDB files.
+feature_extraction/README.md	Usage notes for PDB-to-feature extraction.
+feature_extraction/extract_test_structure_features.py	Structure, surface, patch, and contact feature extraction helper.
+feature_extraction/extract_interface_features.py	Shared interface feature functions used by the extractor.
+feature_extraction/score_pyrosetta_interface.py	PyRosetta InterfaceAnalyzer and shape-complementarity scorer.
+feature_extraction/filter_sabdab_dataset.py	Shared residue, atom, and contact utilities.
+feature_extraction/boltz_pilot_gold300.py	Shared TSV and structure helpers required by interface feature code.
+models/main_structure_no_boltz/residue_graph_model.pt	Main model checkpoint: graph + structure/interface/patch/PyRosetta features, no Boltz confidence.
+models/main_structure_no_boltz/model_metadata.json	Main model metadata, thresholds, and feature mode.
+models/main_structure_no_boltz/cv_summary.json	Main model cross-validation summary.
+models/main_structure_no_boltz/threshold_specificity_sweep.tsv	Main model threshold sweep.
+models/main_plus_boltz/residue_graph_model.pt	Boltz-enhanced model checkpoint: graph + Boltz confidence + interface/patch/PyRosetta features.
+models/main_plus_boltz/model_metadata.json	Boltz-enhanced model metadata, thresholds, and feature mode.
+models/main_plus_boltz/cv_summary.json	Boltz-enhanced model cross-validation summary.
+models/main_plus_boltz/threshold_specificity_sweep.tsv	Boltz-enhanced model threshold sweep.
+examples/test_data_main_screen.tsv	Example screening output using the main model on test_data.
+examples/pdb_list_template.tsv	Template TSV for explicit PDB list and optional sequence/CDR metadata.
+examples/pdb_features_dryrun/structure_features.tsv	Dry-run structure feature extraction example without PyRosetta.
+examples/pdb_features_one_full/features_with_pyrosetta.tsv	One-PDB full feature extraction example with PyRosetta fields.
+examples/pdb_features_one_full/main_screen.tsv	One-PDB end-to-end screening example using extracted features.

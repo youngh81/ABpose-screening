@@ -1,0 +1,10 @@
+Copyright (c) 2026 ABpose contributors.
+
+All rights reserved unless a separate written license is provided.
+
+This repository contains trained model weights and research code for
+antibody-antigen pose filtering. Redistribution, sublicensing, or commercial
+use is not permitted without permission from the copyright holder.
+
+PyRosetta is not distributed with this repository. Use of PyRosetta is governed
+by the RosettaCommons/PyRosetta license terms.

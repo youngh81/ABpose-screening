@@ -1,0 +1,8 @@
+torch
+numpy
+gemmi
+freesasa
+
+# Optional:
+# PyRosetta is required only for PyRosetta feature extraction.
+# Install it separately through a licensed PyRosetta/conda environment.

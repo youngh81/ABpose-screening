@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local outputs
+outputs/
+runs/
+tmp/
+*.log
+
+# Large raw structural datasets; keep curated examples and packaged models.
+*.cif
+*.mmcif
+*.cif.gz
+*.bcif
+*.npz
+
+# Local environment files
+.env
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp

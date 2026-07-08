@@ -1,0 +1,2 @@
+case_id	sample_id	sample_index	prediction_file	model_id	threshold_mode	usable_score	strict_score	usable_threshold	strict_threshold	usable_pass	strict_pass	node_count	edge_count
+1230-PRLR-AB	design_1596	1596	data/test_data/1230-PRLR-AB/design_1596_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.627356	0.412887	0.469171	0.590833	1	0	37	504

@@ -1,0 +1,36 @@
+{
+  "model_id": "main_plus_boltz",
+  "description": "Boltz-enhanced ABpose pose filter. Uses residue graph plus Boltz confidence/pTM/iPTM/PDE, interface/patch, and PyRosetta features. Use only for Boltz-style prediction outputs where confidence fields are available.",
+  "model_file": "residue_graph_model.pt",
+  "feature_mode": "legacy_boltz",
+  "hidden": 64,
+  "layers": 2,
+  "thresholds": {
+    "f1": {
+      "usable_pose": 0.5378376841545105,
+      "strict_pose": 0.4037569463253021
+    },
+    "spec0.80": {
+      "usable_pose": 0.5378376841545105,
+      "strict_pose": 0.45476654171943665
+    },
+    "spec0.85": {
+      "usable_pose": 0.5378376841545105,
+      "strict_pose": 0.6583425998687744
+    },
+    "spec0.90": {
+      "usable_pose": 0.6558160185813904,
+      "strict_pose": 0.7613170146942139
+    },
+    "spec0.95": {
+      "usable_pose": 0.7840985059738159,
+      "strict_pose": 0.8611457943916321
+    }
+  },
+  "recommended_threshold": "spec0.85",
+  "cv_strict": {
+    "roc_auc": 0.9040005879420242,
+    "pr_auc": 0.7884272140751698,
+    "f1": 0.7881856540084389
+  }
+}

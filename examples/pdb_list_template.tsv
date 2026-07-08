@@ -1,0 +1,2 @@
+prediction_file	case_id	sample_id	sample_index	vh_sequence	vl_sequence	antigen_sequence	cdr_h1_seq	cdr_h2_seq	cdr_h3_seq	cdr_l1_seq	cdr_l2_seq	cdr_l3_seq
+path/to/model_001.pdb	my_target	model_001	1											

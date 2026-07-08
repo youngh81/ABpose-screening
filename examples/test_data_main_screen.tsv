@@ -1,0 +1,26 @@
+case_id	sample_id	sample_index	prediction_file	model_id	threshold_mode	usable_score	strict_score	usable_threshold	strict_threshold	usable_pass	strict_pass	node_count	edge_count
+1217-PRLR-AB	design_1145	1145	data/test_data/1217-PRLR-AB 2/1217-PRLR-AB/design_1145_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.156024	0.067456	0.469171	0.590833	0	0	32	470
+1217-PRLR-AB	design_1748	1748	data/test_data/1217-PRLR-AB 2/1217-PRLR-AB/design_1748_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.712920	0.366800	0.469171	0.590833	1	0	36	576
+1217-PRLR-AB	design_1836	1836	data/test_data/1217-PRLR-AB 2/1217-PRLR-AB/design_1836_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.597398	0.291559	0.469171	0.590833	1	0	39	638
+1217-PRLR-AB	design_2147	2147	data/test_data/1217-PRLR-AB 2/1217-PRLR-AB/design_2147_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.857583	0.681678	0.469171	0.590833	1	1	36	502
+1217-PRLR-AB	design_2460	2460	data/test_data/1217-PRLR-AB 2/1217-PRLR-AB/design_2460_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.444368	0.229686	0.469171	0.590833	0	0	29	402
+1217-PRLR-AB	design_247	247	data/test_data/1217-PRLR-AB 2/1217-PRLR-AB/design_247_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.769490	0.439870	0.469171	0.590833	1	0	31	446
+1217-PRLR-AB	design_3269	3269	data/test_data/1217-PRLR-AB 2/1217-PRLR-AB/design_3269_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.849845	0.540746	0.469171	0.590833	1	0	34	500
+1217-PRLR-AB	design_350	350	data/test_data/1217-PRLR-AB 2/1217-PRLR-AB/design_350_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.737681	0.406440	0.469171	0.590833	1	0	33	476
+1217-PRLR-AB	design_4051	4051	data/test_data/1217-PRLR-AB 2/1217-PRLR-AB/design_4051_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.781580	0.485299	0.469171	0.590833	1	0	38	570
+1217-PRLR-AB	design_965	965	data/test_data/1217-PRLR-AB 2/1217-PRLR-AB/design_965_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.764652	0.509344	0.469171	0.590833	1	0	31	436
+1230-PRLR-AB	design_1596	1596	data/test_data/1230-PRLR-AB/design_1596_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.375261	0.158409	0.469171	0.590833	0	0	34	440
+1230-PRLR-AB	design_1683	1683	data/test_data/1230-PRLR-AB/design_1683_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.705333	0.458824	0.469171	0.590833	1	0	43	702
+1230-PRLR-AB	design_1925	1925	data/test_data/1230-PRLR-AB/design_1925_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.506121	0.253484	0.469171	0.590833	1	0	32	452
+1230-PRLR-AB	design_2288	2288	data/test_data/1230-PRLR-AB/design_2288_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.799983	0.484533	0.469171	0.590833	1	0	37	508
+1230-PRLR-AB	design_2322	2322	data/test_data/1230-PRLR-AB/design_2322_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.624707	0.369185	0.469171	0.590833	1	0	39	576
+1230-PRLR-AB	design_304	304	data/test_data/1230-PRLR-AB/design_304_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.604954	0.307695	0.469171	0.590833	1	0	43	756
+1230-PRLR-AB	design_3304	3304	data/test_data/1230-PRLR-AB/design_3304_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.104990	0.049696	0.469171	0.590833	0	0	29	280
+1230-PRLR-AB	design_3437	3437	data/test_data/1230-PRLR-AB/design_3437_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.624100	0.388342	0.469171	0.590833	1	0	39	578
+1230-PRLR-AB	design_3575	3575	data/test_data/1230-PRLR-AB/design_3575_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.425798	0.214179	0.469171	0.590833	0	0	36	586
+1230-PRLR-AB	design_4520	4520	data/test_data/1230-PRLR-AB/design_4520_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.333249	0.151014	0.469171	0.590833	0	0	30	318
+1230-PRLR-AB	design_5360	5360	data/test_data/1230-PRLR-AB/design_5360_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.224571	0.085524	0.469171	0.590833	0	0	37	524
+1230-PRLR-AB	design_536	536	data/test_data/1230-PRLR-AB/design_536_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.361986	0.173541	0.469171	0.590833	0	0	30	390
+1230-PRLR-AB	design_5611	5611	data/test_data/1230-PRLR-AB/design_5611_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.329072	0.179250	0.469171	0.590833	0	0	32	382
+1230-PRLR-AB	design_737	737	data/test_data/1230-PRLR-AB/design_737_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.881441	0.681778	0.469171	0.590833	1	1	45	716
+1230-PRLR-AB	design_748	748	data/test_data/1230-PRLR-AB/design_748_dldesign_0_best.pdb	main_structure_no_boltz	spec0.85	0.887185	0.685951	0.469171	0.590833	1	1	42	706

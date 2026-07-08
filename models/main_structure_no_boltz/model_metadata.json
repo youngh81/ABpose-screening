@@ -1,0 +1,36 @@
+{
+  "model_id": "main_structure_no_boltz",
+  "description": "Main ABpose pose filter. Uses residue graph plus structure/interface/patch/PyRosetta features. Does not use Boltz confidence, pTM/iPTM, PAE/PDE, or pose consensus.",
+  "model_file": "residue_graph_model.pt",
+  "feature_mode": "structure",
+  "hidden": 64,
+  "layers": 2,
+  "thresholds": {
+    "f1": {
+      "usable_pose": 0.3852774202823639,
+      "strict_pose": 0.28806012868881226
+    },
+    "spec0.80": {
+      "usable_pose": 0.3852774202823639,
+      "strict_pose": 0.45369842648506165
+    },
+    "spec0.85": {
+      "usable_pose": 0.4691707491874695,
+      "strict_pose": 0.5908329486846924
+    },
+    "spec0.90": {
+      "usable_pose": 0.6558375954627991,
+      "strict_pose": 0.7061765789985657
+    },
+    "spec0.95": {
+      "usable_pose": 0.8360599279403687,
+      "strict_pose": 0.8216115832328796
+    }
+  },
+  "recommended_threshold": "spec0.85",
+  "cv_strict": {
+    "roc_auc": 0.8675422235728999,
+    "pr_auc": 0.7324518040674437,
+    "f1": 0.7227310574521232
+  }
+}

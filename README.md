@@ -52,7 +52,7 @@ a licensed conda environment, then pass its Python executable with:
 On the current workstation, this works:
 
 ```text
-/home/hopemed/anaconda3/envs/af2_binder_design_1/bin/python
+/home/anaconda3/envs/af2_binder_design_1/bin/python
 ```
 
 ## Which Model To Use
@@ -156,10 +156,10 @@ data/test_data/test_structure_features_with_pyrosetta.tsv
 For RFantibody/Chai-style generated antibody-antigen PDB complexes:
 
 ```bash
-/home/hopemed/anaconda3/envs/boltz/bin/python screening_package/feature_extraction/extract_pdb_features.py \
+/home/anaconda3/envs/boltz/bin/python screening_package/feature_extraction/extract_pdb_features.py \
   --pdb-root path/to/pdb_folder \
   --out-dir path/to/abpose_features \
-  --pyrosetta-python /home/hopemed/anaconda3/envs/af2_binder_design_1/bin/python \
+  --pyrosetta-python /home/anaconda3/envs/af2_binder_design_1/bin/python \
   --pyrosetta-workers 4
 ```
 
@@ -170,7 +170,7 @@ directory, use:
 python feature_extraction/extract_pdb_features.py \
   --pdb-root path/to/pdb_folder \
   --out-dir outputs/my_target_features \
-  --pyrosetta-python /home/hopemed/anaconda3/envs/af2_binder_design_1/bin/python \
+  --pyrosetta-python /home/anaconda3/envs/af2_binder_design_1/bin/python \
   --pyrosetta-workers 4
 ```
 
@@ -191,7 +191,7 @@ screening_package/feature_extraction/README.md
 Run the main model:
 
 ```bash
-/home/hopemed/anaconda3/envs/boltz/bin/python screening_package/screen_with_pose_filter.py \
+/home/anaconda3/envs/boltz/bin/python screening_package/screen_with_pose_filter.py \
   --model main \
   --features-tsv path/to/abpose_features/features_with_pyrosetta.tsv \
   --out path/to/abpose_features/main_screen.tsv \
@@ -227,7 +227,7 @@ strict_score descending
 Run the Boltz-enhanced model:
 
 ```bash
-/home/hopemed/anaconda3/envs/boltz/bin/python screening_package/screen_with_pose_filter.py \
+/home/anaconda3/envs/boltz/bin/python screening_package/screen_with_pose_filter.py \
   --model boltz \
   --features-tsv path/to/boltz_feature_table_with_confidence_and_pyrosetta.tsv \
   --out boltz_screen.tsv \
@@ -267,7 +267,7 @@ strict_score descending
 The packaged example was generated with:
 
 ```bash
-/home/hopemed/anaconda3/envs/boltz/bin/python screening_package/screen_with_pose_filter.py \
+/home/anaconda3/envs/boltz/bin/python screening_package/screen_with_pose_filter.py \
   --model main \
   --features-tsv data/test_data/test_structure_features_with_pyrosetta.tsv \
   --out screening_package/examples/test_data_main_screen.tsv \
